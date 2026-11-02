@@ -1,4 +1,4 @@
-# AGENT SKRIPSI ODDY
+# AGENT SKRIPSI KU
 
 Selamat datang di wiki resmi proyek `agent-skripsi-ku`. Proyek ini berisi blueprint dan panduan untuk membangun agent akademik bernama `oddy` yang fokus membantu proses penulisan proposal dan skripsi dengan standar ilmiah yang lebih terstruktur, konsisten, dan sesuai template UNPAM 4.0.
 
